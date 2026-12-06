@@ -158,7 +158,7 @@ Visualisasi hasil analisis disimpan dalam folder `outputs/figures/`.
 ## Struktur Proyek
 
 ```text
-youtube-comment-sentiment-analysis/
+the-one-piece-trailer-sentiment-analysis/
 │
 ├── data/
 │   ├── raw/
@@ -194,13 +194,13 @@ youtube-comment-sentiment-analysis/
 1. Clone repository:
 
    ```bash
-   git clone https://github.com/nikamushi/youtube-comment-sentiment-analysis.git
+   git clone https://github.com/nikamushi/the-one-piece-trailer-sentiment-analysis.git
    ```
 
 2. Masuk ke direktori proyek:
 
    ```bash
-   cd youtube-comment-sentiment-analysis
+   cd the-one-piece-trailer-sentiment-analysis
    ```
 
 3. Siapkan Python dan install library yang digunakan:
